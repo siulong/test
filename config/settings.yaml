@@ -1,0 +1,11 @@
+# 命令行加法计算器配置文件
+
+# 输出设置
+output:
+  precision: 2  # 小数精度
+  show_decimal: true  # 是否显示小数点
+
+# 程序设置
+program:
+  name: "加法计算器"
+  version: "1.0.0"
